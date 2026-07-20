@@ -1,0 +1,6 @@
+chronos
+chronos.exe
+*.o
+.vscode/
+.idea/
+.DS_Store
